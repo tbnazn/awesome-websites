@@ -628,6 +628,7 @@ Most of the websites are just for fun and some are very useful for specific purp
 * [https://workroomcalc.co.uk](https://workroomcalc.co.uk/) : Free in-browser Roman blind calculator. Estimate finished size, fabric and lining cuts, rods, rings and cord. No signup.
 * [https://watermarkremoverio.org/](https://watermarkremoverio.org/): Watermark Remover - Remove Watermarks from Images with AI
 * [https://wowcoloring.com](https://wowcoloring.com/) : Free printable coloring pages for kids and adults. 2,000+ PDF sheets across 50+ themes like animals, mandalas and holidays, no sign-up needed. :free:
+* [https://wobverse.com](https://wobverse.com/) : Browser-based photo editor and animator that runs on your device with no account or photo uploads. Supports color styles, cutout, retouch, region animation, and export to GIF, APNG, WebP, AVIF, WebM, or MP4. :free:
 
 ## Y : 
 * [http://www.youtube-mp3.org](http://www.youtube-mp3.org/) : Convert YouTube videos to MP3s. :cinema:
